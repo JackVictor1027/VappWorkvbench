@@ -1,0 +1,135 @@
+{
+    "user_name":"JackVictor",
+    "confirmed": true,
+    "currentCost": 57500,
+    "fileName": "D0472BE5.json",
+    "points": [
+        {
+            "hour": 0,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 1,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 2,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 3,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 4,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 5,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 6,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 7,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 8,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 9,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 10,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 11,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 12,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 13,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 14,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 15,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 16,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 17,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 18,
+            "power": 5,
+            "price": 800
+        },
+        {
+            "hour": 19,
+            "power": 5,
+            "price": 800
+        },
+        {
+            "hour": 20,
+            "power": 5,
+            "price": 800
+        },
+        {
+            "hour": 21,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 22,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 23,
+            "power": 5,
+            "price": 500
+        }
+    ],
+    "recordId": "D0472BE5",
+    "sampleDate": "2026-10-08",
+    "saved": "true",
+    "savedAt": "2026-11-01 10:26:01",
+    "scene": "正常日",
+    "strategy": "不调节",
+    "version": 1
+}

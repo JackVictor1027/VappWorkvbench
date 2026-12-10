@@ -1,0 +1,134 @@
+{
+    "confirmed": true,
+    "currentCost": 56600,
+    "fileName": "749108BD.json",
+    "points": [
+        {
+            "hour": 0,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 1,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 2,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 3,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 4,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 5,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 6,
+            "power": 5,
+            "price": 300
+        },
+        {
+            "hour": 7,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 8,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 9,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 10,
+            "power": 7,
+            "price": 500
+        },
+        {
+            "hour": 11,
+            "power": 7,
+            "price": 500
+        },
+        {
+            "hour": 12,
+            "power": 7,
+            "price": 500
+        },
+        {
+            "hour": 13,
+            "power": 6,
+            "price": 500
+        },
+        {
+            "hour": 14,
+            "power": 6,
+            "price": 500
+        },
+        {
+            "hour": 15,
+            "power": 6,
+            "price": 500
+        },
+        {
+            "hour": 16,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 17,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 18,
+            "power": 2,
+            "price": 1100
+        },
+        {
+            "hour": 19,
+            "power": 2,
+            "price": 1100
+        },
+        {
+            "hour": 20,
+            "power": 2,
+            "price": 1100
+        },
+        {
+            "hour": 21,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 22,
+            "power": 5,
+            "price": 500
+        },
+        {
+            "hour": 23,
+            "power": 5,
+            "price": 500
+        }
+    ],
+    "recordId": "749108BD",
+    "sampleDate": "2026-10-08",
+    "saved": "true",
+    "savedAt": "2026-11-01 11:18:59",
+    "scene": "晚高峰",
+    "strategy": "联合样例",
+    "version": 1
+}

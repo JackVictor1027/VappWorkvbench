@@ -1,0 +1,167 @@
+{
+    "plan": {
+        "baselineCost": 62000,
+        "confirmed": false,
+        "currentCost": 56600,
+        "currentPower": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            7,
+            7,
+            7,
+            6,
+            6,
+            6,
+            5,
+            5,
+            2,
+            2,
+            2,
+            5,
+            5,
+            5
+        ],
+        "points": [
+            {
+                "baselinePower": 5,
+                "hour": 0,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 1,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 2,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 3,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 4,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 5,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 6,
+                "price": 300
+            },
+            {
+                "baselinePower": 5,
+                "hour": 7,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 8,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 9,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 10,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 11,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 12,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 13,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 14,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 15,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 16,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 17,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 18,
+                "price": 1100
+            },
+            {
+                "baselinePower": 5,
+                "hour": 19,
+                "price": 1100
+            },
+            {
+                "baselinePower": 5,
+                "hour": 20,
+                "price": 1100
+            },
+            {
+                "baselinePower": 5,
+                "hour": 21,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 22,
+                "price": 500
+            },
+            {
+                "baselinePower": 5,
+                "hour": 23,
+                "price": 500
+            }
+        ],
+        "sampleDate": "2026-10-08",
+        "samplePlanLoaded": true,
+        "saved": false,
+        "savedAt": "",
+        "saving": 5400,
+        "scene": "晚高峰",
+        "strategy": "联合样例"
+    },
+    "readOnly": false,
+    "recordId": "",
+    "savedAt": "2026-11-01 11:26:20",
+    "taskState": "Ready",
+    "version": 1
+}

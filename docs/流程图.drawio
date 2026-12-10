@@ -1,0 +1,207 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="uusWnwIbtnhiGjPY4OS6">
+    <mxGraphModel dx="1644" dy="579" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-4" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;收到从站响应帧&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-33" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;解析Modbus RTU帧&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-6" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-26" connectable="0" parent="zS9s_gnxs_EjO7-WCfSi-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;是&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1289" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-7" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-8" connectable="0" parent="zS9s_gnxs_EjO7-WCfSi-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;否&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0279" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;帧头是否合法&lt;/font&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;（是否为从站地址）&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="370" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Buf.consume(1)" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="-120" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="-60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="40" width="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="-180" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="-240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Capacity:8" vertex="1">
+          <mxGeometry height="30" width="60" x="-250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="180" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-160" y="190" as="sourcePoint" />
+            <mxPoint x="-160" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="tail" vertex="1">
+          <mxGeometry height="30" width="60" x="-190" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="190" as="sourcePoint" />
+            <mxPoint x="140" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="head" vertex="1">
+          <mxGeometry height="30" width="60" x="110" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-25" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-9" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.831;entryY=0.726;entryDx=0;entryDy=0;entryPerimeter=0;" target="zS9s_gnxs_EjO7-WCfSi-3" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.7522" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="400" />
+              <mxPoint x="502.96" y="400" />
+            </Array>
+            <mxPoint x="720" y="430" as="sourcePoint" />
+            <mxPoint x="500" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-29" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-30" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="449.9999999999998" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-31" connectable="0" parent="zS9s_gnxs_EjO7-WCfSi-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;是&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0153" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-27" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;帧长度是否合法&lt;/font&gt;&lt;div&gt;(帧长是否满足最小长度)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="370" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="return&amp;nbsp;&lt;div&gt;ParserError:NeedMoreData&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="650" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-38" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-39" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-40" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-41" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-32" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="根据功能码决定该帧的长度应该为多少" vertex="1">
+          <mxGeometry height="80" width="160" x="370" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-46" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;0x80异常帧&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="136.5" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-48" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;03/04读操作&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="306.5" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-51" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;06/10写操作&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="476.5" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-52" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;未知功能码&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="643.5" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-53" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="zS9s_gnxs_EjO7-WCfSi-54">
+          <mxGeometry relative="1" x="0.0012" as="geometry">
+            <Array as="points">
+              <mxPoint x="196.5" y="1130" />
+              <mxPoint x="450" y="1130" />
+            </Array>
+            <mxPoint x="196.5" y="1100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;expectLen=5&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="136.5" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-56" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;expectLen&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;=5+2*N&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="306.5" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-57" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;expectLen&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;=8&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="476.5" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-59" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zS9s_gnxs_EjO7-WCfSi-54">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="703.5" y="1130" />
+              <mxPoint x="450" y="1130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;return&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;ParserError::InvalidLength&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="643.5" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-61" edge="1" parent="1" source="zS9s_gnxs_EjO7-WCfSi-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="1340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;按长度取走剩余字节&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="zS9s_gnxs_EjO7-WCfSi-62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;按功能码返回帧&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="1340" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
