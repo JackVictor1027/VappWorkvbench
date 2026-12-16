@@ -1,7 +1,6 @@
 HEADERS += \
     $$PWD/modbus_master.h \
     $$PWD/register_map.h \
-    $$PWD/register_map.h \
     $$PWD/serial_transport.h \
     $$PWD/virtual_ems_slave.h
 

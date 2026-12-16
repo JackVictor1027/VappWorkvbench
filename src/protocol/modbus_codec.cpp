@@ -45,6 +45,25 @@ namespace vpp
         return frame;
     }
 
+    QByteArray ModbusCodec::buildWriteMultiple(uint8_t slaveAddr, uint16_t startAddr, const QVector<uint16_t> &values)
+    {
+        if(values.isEmpty() || values.size()>123) return {};
+
+        const auto count = static_cast<uint16_t>(values.size());
+        const auto byteCount = static_cast<uint8_t>(count * 2);
+
+        QByteArray frame;
+        frame.reserve(9 + byteCount);
+        frame.append(static_cast<char>(slaveAddr)); // 字节0：从站地址
+        frame.append(static_cast<char>(0x10));      // 字节1：功能码 0x06 (写单个寄存器)
+        appendBigEndianU16(frame, startAddr);         // 字节2~3：目标寄存器地址
+        for(const auto value:values)
+            appendBigEndianU16(frame, value);           // 字节4~5：要写入的 16 位值
+        appendCrc16Tail(frame);                     // 字节6~7：CRC-16 小端尾
+        return frame;
+    }
+
+
     ParseResult ModbusCodec::tryParseResponse(RingBuffer<uint8_t, 4096>& rxBuf, uint8_t expectedAddr) {
         // 1. 滑窗过滤帧头前的垃圾字节：如果队头不是我们要等的从站地址，直接丢掉1字节继续找
         while (rxBuf.getSize() > 0 && rxBuf.peek(0) != expectedAddr) {

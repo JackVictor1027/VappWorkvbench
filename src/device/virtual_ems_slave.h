@@ -46,7 +46,7 @@ private:
     void applyWriteRegister(uint16_t addr,uint16_t rawVal);
     bool isHardwareLocked()const;
 
-    QByteArray buildExceptionFrame(uint8_t func, uint8_t excCode);
+    QByteArray buildExceptionFrame(uint8_t func, uint8_t excCode) const;
     void emitResponseWithFaults(QByteArray resp);
     void syncPhysicsToRegisters();
 

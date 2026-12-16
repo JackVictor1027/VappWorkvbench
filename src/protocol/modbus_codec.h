@@ -53,6 +53,9 @@ public:
     // 【编码器 2】打包 0x06 写单个保持寄存器请求帧（固定 8 字节，用于遥控启停/遥调功率）
     static QByteArray buildWriteSingle(uint8_t slaveAddr, uint16_t regAddr, uint16_t value);
 
+    // 【编码器 3】打包 0x10写多个保持寄存器请求帧(9+2*N字节，用于批量遥调功率+模式）
+    static QByteArray buildWriteMultiple(uint8_t slaveAddr,uint16_t startAddr,const QVector<uint16_t>& values);
+
     // 【解码器】从环形缓冲区尝试拆出一帧属于 expectedAddr 的响应
     static ParseResult tryParseResponse(RingBuffer<uint8_t, 4096>& rxBuf, uint8_t expectedAddr);
 

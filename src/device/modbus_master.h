@@ -3,7 +3,7 @@
 
 #include <QObject>
 
-class ModbusMaster
+class ModbusMaster : public QObject
 {
     Q_OBJECT
 public:
