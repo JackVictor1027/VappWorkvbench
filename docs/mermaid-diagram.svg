@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3537.5321666666664 2146.3999999999996" width="3537.5321666666664" height="2146.3999999999996" style="--bg:#FFFFFF;--fg:#1E293B;--line:#64748B;--muted:#475569;--surface:#F8FAFC;--border:#CBD5E1;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="UI" data-label="表现层与工业可视化 (UI 主线程 · src/mainwindow.* &amp; src/ui/)">
+  <rect x="424.9979999999996" y="1233" width="2071.388" height="317.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="424.9979999999996" y="1233" width="2071.388" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="436.9979999999996" y="1247" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">表现层与工业可视化 (UI 主线程 · src/mainwindow.* &amp; src/ui/)</text>
+</g>
+<g class="subgraph" data-id="CoreIO" data-label="核心状态与持久化层 (src/core/ &amp; src/io/)">
+  <rect x="2517.3859999999995" y="1648.7" width="427.17699999999996" height="215.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2517.3859999999995" y="1648.7" width="427.17699999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2529.3859999999995" y="1662.7" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">核心状态与持久化层 (src/core/ &amp; src/io/)</text>
+</g>
+<g class="subgraph" data-id="Market" data-label="电力现货与优化内核 (QtConcurrent 异步 · src/market/)">
+  <rect x="2433.4503749999994" y="1992.6" width="728.549" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2433.4503749999994" y="1992.6" width="728.549" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2445.4503749999994" y="2006.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">电力现货与优化内核 (QtConcurrent 异步 · src/market/)</text>
+</g>
+<g class="subgraph" data-id="AgentLayer" data-label="AI 预测与 ReAct 决策层 (QtNetwork 异步 · src/agent/)">
+  <rect x="2490.570775" y="258.1" width="850.3184333333331" height="317.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2490.570775" y="258.1" width="850.3184333333331" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2502.570775" y="272.1" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">AI 预测与 ReAct 决策层 (QtNetwork 异步 · src/agent/)</text>
+</g>
+<g class="subgraph" data-id="Device" data-label="嵌入式上位机与硬件在环层 (独立 QThread · src/device/)">
+  <rect x="1382.0988749999997" y="694.1000000000001" width="754.3135" height="402.3" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1382.0988749999997" y="694.1000000000001" width="754.3135" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1394.0988749999997" y="708.1000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">嵌入式上位机与硬件在环层 (独立 QThread · src/device/)</text>
+</g>
+<g class="subgraph" data-id="Protocol" data-label="底层协议栈 (零UI依赖纯C++ · src/protocol/)">
+  <rect x="80" y="1746.9999999999998" width="316.99799999999993" height="215.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="80" y="1746.9999999999998" width="316.99799999999993" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="92" y="1760.9999999999998" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">底层协议栈 (零UI依赖纯C++ · src/protocol/)</text>
+</g>
+<g class="subgraph" data-id="External" data-label="外部硬件或可选 AI 服务">
+  <rect x="2805.0351666666666" y="1480.9" width="494.3929999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2805.0351666666666" y="1480.9" width="494.3929999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2817.0351666666666" y="1494.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">外部硬件或可选 AI 服务</text>
+</g>
+<g class="subgraph" data-id="Tests" data-label="自动化测试工程 (tests/ · QtTest)">
+  <rect x="84.79112499999974" y="40" width="365.16299999999995" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="84.79112499999974" y="40" width="365.16299999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="96.79112499999974" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">自动化测试工程 (tests/ · QtTest)</text>
+</g>
+<polyline class="edge" data-from="TR" data-to="OPT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3089.780258333333,457.70000000000005 3089.780258333333,469.70000000000005 3310.8892083333335,469.70000000000005 3310.889208333333,1450.9 3309.4281666666666,1450.9 3309.4281666666666,1974.6 2988.680375,1974.6 2988.6803749999995,2036.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TR" data-to="SET" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2909.8894583333336,457.70000000000005 2909.8894583333336,469.70000000000005 2863.928408333333,469.70000000000005 2863.928408333333,1164.6999999999998 2506.3859999999995,1164.6999999999998 2506.3859999999995,1962.6 2626.4058749999995,1962.6 2626.4058749999995,2036.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="UI" data-to="AS" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="信号槽订阅" points="1460.6919999999996,1550.4 1460.692,1630.7 2667.913833333333,1630.7 2667.913833333333,1692.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="AS" data-to="Market" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="异步任务结果" points="2825.5654999999997,1746.5 2825.5654999999997,1758.5 2927.5629999999996,1758.5 2927.5629999999996,1974.6 2807.5431249999997,1974.6 2807.5431249999997,1992.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="AS" data-to="AgentLayer" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="推理日志 / 待审批工单" points="2636.3834999999995,1746.5 2636.3834999999995,1758.5 2533.3859999999995,1758.5 2533.3859999999995,1906.3 3436.4281666666666,1906.3 3436.4281666666666,240.10000000000014 2627.1311083333335,240.10000000000014 2627.1311083333335,258.10000000000014" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="MM" data-to="UI" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="跨线程 QueuedConnection
+TelemetrySnapshot &amp; HEX报文" points="1593.9498749999996,791.9000000000001 1593.9498749999996,815.9000000000001 1502.5243749999997,815.9000000000001 1502.524374999999,1138.4 1460.6919999999993,1138.4 1460.6919999999989,1233" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GD" data-to="MM" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="必须经 UI 人工确认(HITL)后
+QueuedConnection 下发遥调" points="2672.4112750000004,559.5 2672.411275,593.5 1593.9498749999998,593.5 1593.9498749999998,738.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TR" data-to="AS" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="读取最新物理 SOC 与告警" points="2969.853058333333,457.70000000000005 2969.853058333333,481.70000000000005 2900.4102083333332,481.70000000000005 2900.4102083333332,1176.6999999999998 2794.0351666666666,1176.6999999999998 2794.035166666666,1692.6999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MM" data-to="MC" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="组帧与流式解包" points="1496.0243749999997,791.9000000000001 1496.0243749999997,803.9000000000001 1447.0616249999996,803.9000000000001 1447.061624999999,1138.4 271.4803749999994,1138.4 271.4803749999994,1728.9999999999998 238.4989999999991,1728.9999999999998 238.4989999999998,1792.75" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="ST" data-to="HW" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="真实串口字节流" points="1984.5823749999995,978.6000000000001 1984.5823749999988,1152.7 2185.4853749999993,1152.7 2185.4853749999993,1221 2928.3366666666657,1221 2928.336666666666,1524.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="FC" data-to="AI_EXT" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="HTTP JSON" points="3106.1497083333334,559.5 3106.1497083333334,1394.6 3136.9015,1394.6 3136.9015,1524.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AG" data-to="AI_EXT" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Function Calling" points="3098.9824583333334,355.90000000000003 3098.9824583333334,367.90000000000003 3323.8892083333335,367.90000000000003 3323.889208333333,1418.6 3363.4281666666666,1418.6 3363.4281666666666,1462.9 3210.164833333333,1462.9 3210.1648333333333,1524.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="QTST" data-to="Protocol" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="回归守护" points="267.37262499999974,137.8 267.3726249999995,1628.3999999999999 204.7489999999998,1628.3999999999999 204.7489999999998,1728.9999999999998 228.4989999999998,1728.9999999999998 228.4989999999998,1746.9999999999998" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="QTST" data-to="Market" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="回归守护" points="184.08187499999974,137.8 184.08187499999985,1628.3999999999999 69,1628.3999999999999 69,1974.6 2616.4058749999995,1974.6 2616.4058749999995,1992.6" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="QTST" data-to="GD" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="回归守护" points="350.6633749999997,137.8 350.66337499999963,171.8 2617.1311083333335,171.8 2617.1311083333335,505.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="P1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1381.4049999999993,1330.8 1381.4049999999993,1354.8 978.0049999999994,1354.8 978.0049999999994,1378.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="P2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1381.4049999999993,1330.8 1381.4049999999993,1354.8 1381.4049999999993,1354.8 1381.4049999999993,1378.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="P3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1381.4049999999993,1330.8 1381.4049999999993,1354.8 1824.0779999999993,1354.8 1824.0779999999993,1378.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="P4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1381.4049999999993,1330.8 1381.4049999999993,1354.8 2270.0854999999992,1354.8 2270.0854999999992,1378.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="P5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1381.4049999999993,1330.8 1381.4049999999993,1354.8 611.2844999999995,1354.8 611.2844999999995,1378.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P1" data-to="EF" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="978.0049999999994,1432.6 978.0049999999994,1456.6 921.8603333333327,1456.6 921.8603333333327,1480.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P1" data-to="LC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="978.0049999999994,1432.6 978.0049999999994,1456.6 1327.3598333333327,1456.6 1327.3598333333327,1480.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P2" data-to="LC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1381.4049999999993,1432.6 1381.4049999999993,1480.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P3" data-to="LC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1824.0779999999993,1432.6 1824.0779999999993,1444.6 1435.450166666666,1444.6 1435.450166666666,1480.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P3" data-to="MVC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1824.0779999999993,1432.6 1824.0779999999993,1444.6 2081.6995833333326,1444.6 2081.6995833333326,1480.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="P4" data-to="MVC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2270.0854999999992,1432.6 2270.0854999999992,1444.6 2124.8767499999994,1444.6 2124.8767499999994,1480.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AS" data-to="IO" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="2730.9744999999994,1746.5 2730.9744999999994,1792.75" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="AG" data-to="TR" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3003.2799583333335,355.90000000000003 3003.2799583333335,367.90000000000003 2999.8348583333336,367.90000000000003 2999.8348583333336,403.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="TR" data-to="FC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="3029.816658333333,457.70000000000005 3029.816658333333,481.70000000000005 3106.1497083333334,481.70000000000005 3106.1497083333334,505.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AG" data-to="GD" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="所有指令必须过硬校验" points="2907.577458333333,355.90000000000003 2907.577458333333,367.90000000000003 2727.691441666667,367.90000000000003 2727.691441666667,505.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MM" data-to="CH" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="1691.8753749999996,791.9000000000001 1691.8753749999996,803.9000000000001 1835.6786249999996,803.9000000000001 1835.6786249999996,839.9000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="CH" data-to="ST" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1835.6786249999996,876.8000000000001 1835.6786249999996,900.8000000000002 1984.5823749999995,900.8000000000002 1984.5823749999995,924.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="CH" data-to="LT" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1835.6786249999996,876.8000000000001 1835.6786249999996,900.8000000000002 1686.7748749999996,900.8000000000002 1686.7748749999996,924.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="LT" data-to="SL" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="1686.7748749999996,978.6000000000001 1686.7748749999996,1026.6000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="MC" data-to="RB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="238.49899999999997,1846.55 238.49899999999997,1892.7999999999997" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="UI" data-to="AS" data-label="信号槽订阅">
+  <rect x="1421.692" y="1593.4" width="77.05000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1460.217" y="1608.5500000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">信号槽订阅</text>
+</g>
+<g class="edge-label" data-from="AS" data-to="Market" data-label="异步任务结果">
+  <rect x="2883.062999999999" y="1913.3" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2927.5279999999993" y="1928.45" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">异步任务结果</text>
+</g>
+<g class="edge-label" data-from="AS" data-to="AgentLayer" data-label="推理日志 / 待审批工单">
+  <rect x="3370.4281666666666" y="1869" width="131.10400000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="3435.9801666666667" y="1884.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">推理日志 / 待审批工单</text>
+</g>
+<g class="edge-label" data-from="MM" data-to="UI" data-label="跨线程 QueuedConnection
+TelemetrySnapshot &amp; HEX报文">
+  <rect x="1378.1920000000002" y="1145.4" width="164.962" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1460.6730000000002" y="1167.7" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1460.6730000000002" dy="-3.3000000000000007">跨线程 QueuedConnection</tspan><tspan x="1460.6730000000002" dy="14.3">TelemetrySnapshot &amp; HEX报文</tspan></text>
+</g>
+<g class="edge-label" data-from="GD" data-to="MM" data-label="必须经 UI 人工确认(HITL)后
+QueuedConnection 下发遥调">
+  <rect x="1514.9498749999998" y="600.5" width="157.24" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1593.5698749999997" y="622.8" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1593.5698749999997" dy="-3.3000000000000007">必须经 UI 人工确认(HITL)后</tspan><tspan x="1593.5698749999997" dy="14.3">QueuedConnection 下发遥调</tspan></text>
+</g>
+<g class="edge-label" data-from="TR" data-to="AS" data-label="读取最新物理 SOC 与告警">
+  <rect x="2719.0351666666666" y="1183.6999999999998" width="149.518" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2793.7941666666666" y="1198.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">读取最新物理 SOC 与告警</text>
+</g>
+<g class="edge-label" data-from="MM" data-to="MC" data-label="组帧与流式解包">
+  <rect x="220.98037500000012" y="1667.6999999999998" width="100.81000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="271.3853750000001" y="1682.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">组帧与流式解包</text>
+</g>
+<g class="edge-label" data-from="ST" data-to="HW" data-label="真实串口字节流">
+  <rect x="2134.9853749999993" y="1159.7" width="100.81000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2185.3903749999995" y="1174.8500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">真实串口字节流</text>
+</g>
+<g class="edge-label" data-from="FC" data-to="AI_EXT" data-label="HTTP JSON">
+  <rect x="3098.4015" y="1401.6" width="76.45599999999999" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="3136.6295" y="1416.75" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTP JSON</text>
+</g>
+<g class="edge-label" data-from="AG" data-to="AI_EXT" data-label="Function Calling">
+  <rect x="3316.4281666666666" y="1425.6" width="93.08800000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="3362.9721666666665" y="1440.75" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Function Calling</text>
+</g>
+<g class="edge-label" data-from="QTST" data-to="Protocol" data-label="回归守护">
+  <rect x="171.7489999999998" y="1635.3999999999999" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="204.3339999999998" y="1650.55" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">回归守护</text>
+</g>
+<g class="edge-label" data-from="QTST" data-to="Market" data-label="回归守护">
+  <rect x="36.00000000000001" y="1667.6999999999998" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="68.58500000000001" y="1682.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">回归守护</text>
+</g>
+<g class="edge-label" data-from="QTST" data-to="GD" data-label="回归守护">
+  <rect x="2584.131108333333" y="178.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2616.716108333333" y="193.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">回归守护</text>
+</g>
+<g class="edge-label" data-from="AG" data-to="GD" data-label="所有指令必须过硬校验">
+  <rect x="2659.191441666667" y="415.6500000000001" width="136.45000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2727.4164416666667" y="430.80000000000007" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">所有指令必须过硬校验</text>
+</g>
+<g class="node" data-id="MW" data-label="MainWindow
+5页侧栏导航 / 顶栏链路徽标 / 状态栏" data-shape="rectangle">
+  <rect x="1244.8339999999994" y="1277" width="273.142" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1381.4049999999993" y="1303.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1381.4049999999993" dy="-3.9000000000000012">MainWindow</tspan><tspan x="1381.4049999999993" dy="16.900000000000002">5页侧栏导航 / 顶栏链路徽标 / 状态栏</tspan></text>
+</g>
+<g class="node" data-id="P1" data-label="OverviewPage
+总览与能量流: 4 KPI 遥测卡 + EnergyFlowWidget" data-shape="rectangle">
+  <rect x="809.5709999999995" y="1378.8" width="336.868" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="978.0049999999994" y="1405.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="978.0049999999994" dy="-3.9000000000000012">OverviewPage</tspan><tspan x="978.0049999999994" dy="16.900000000000002">总览与能量流: 4 KPI 遥测卡 + EnergyFlowWidget</tspan></text>
+</g>
+<g class="node" data-id="P2" data-label="AgentForecastPage
+市场预测与 Agent 驾驶舱: 特征配置 + ReAct 时间线 + 审批卡" data-shape="rectangle">
+  <rect x="1174.4389999999994" y="1378.8" width="413.9319999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1381.4049999999993" y="1405.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1381.4049999999993" dy="-3.9000000000000012">AgentForecastPage</tspan><tspan x="1381.4049999999993" dy="16.900000000000002">市场预测与 Agent 驾驶舱: 特征配置 + ReAct 时间线 + 审批卡</tspan></text>
+</g>
+<g class="node" data-id="P3" data-label="PlanViewpage
+96点交易台: QTableView(MVC) + 双结算偏差对比 + 遥调下发" data-shape="rectangle">
+  <rect x="1616.3709999999994" y="1378.8" width="415.41399999999993" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1824.0779999999993" y="1405.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1824.0779999999993" dy="-3.9000000000000012">PlanViewpage</tspan><tspan x="1824.0779999999993" dy="16.900000000000002">96点交易台: QTableView(MVC) + 双结算偏差对比 + 遥调下发</tspan></text>
+</g>
+<g class="node" data-id="P4" data-label="DevicePage
+上位机监控页: 串口配置 + 四遥仪表 + HEX报文流 + 故障注入" data-shape="rectangle">
+  <rect x="2059.7849999999994" y="1378.8" width="420.601" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2270.0854999999992" y="1405.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2270.0854999999992" dy="-3.9000000000000012">DevicePage</tspan><tspan x="2270.0854999999992" dy="16.900000000000002">上位机监控页: 串口配置 + 四遥仪表 + HEX报文流 + 故障注入</tspan></text>
+</g>
+<g class="node" data-id="P5" data-label="HistoryPage
+历史复盘与结算审计: 96点v2快照 + 偏差率统计" data-shape="rectangle">
+  <rect x="440.9979999999996" y="1378.8" width="340.5729999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="611.2844999999995" y="1405.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="611.2844999999995" dy="-3.9000000000000012">HistoryPage</tspan><tspan x="611.2844999999995" dy="16.900000000000002">历史复盘与结算审计: 96点v2快照 + 偏差率统计</tspan></text>
+</g>
+<g class="node" data-id="EF" data-label="EnergyFlowWidget
+QPainter 源网荷储环形能流图" data-shape="rectangle">
+  <rect x="807.1488333333327" y="1480.6" width="229.423" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="921.8603333333327" y="1507.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="921.8603333333327" dy="-3.9000000000000012">EnergyFlowWidget</tspan><tspan x="921.8603333333327" dy="16.900000000000002">QPainter 源网荷储环形能流图</tspan></text>
+</g>
+<g class="node" data-id="LC" data-label="LineChartWidget
+双Y轴(功率/电价 + SOC虚线) + P10-P90 置信带" data-shape="rectangle">
+  <rect x="1219.2694999999994" y="1480.6" width="324.27099999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1381.4049999999993" y="1507.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1381.4049999999993" dy="-3.9000000000000012">LineChartWidget</tspan><tspan x="1381.4049999999993" dy="16.900000000000002">双Y轴(功率/电价 + SOC虚线) + P10-P90 置信带</tspan></text>
+</g>
+<g class="node" data-id="MVC" data-label="PlanTableModel &amp; ModbusLogModel
+QAbstractTableModel O(1) 增量刷新" data-shape="rectangle">
+  <rect x="1952.1680833333326" y="1480.6" width="259.063" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2081.6995833333326" y="1507.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2081.6995833333326" dy="-3.9000000000000012">PlanTableModel &amp; ModbusLogModel</tspan><tspan x="2081.6995833333326" dy="16.900000000000002">QAbstractTableModel O(1) 增量刷新</tspan></text>
+</g>
+<g class="node" data-id="AS" data-label="AppState (全局状态中枢)
+96点方案 / TaskState / 实时 TelemetrySnapshot / 审批流" data-shape="rectangle">
+  <rect x="2541.7924999999996" y="1692.7" width="378.3639999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2730.9744999999994" y="1719.6000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2730.9744999999994" dy="-3.9000000000000012">AppState (全局状态中枢)</tspan><tspan x="2730.9744999999994" dy="16.900000000000002">96点方案 / TaskState / 实时 TelemetrySnapshot / 审批流</tspan></text>
+</g>
+<g class="node" data-id="IO" data-label="HistoryStore &amp; SessionStore (v2)
+96点 JSON 归档 + QSaveFile 原子恢复 (NaN 严格保留)" data-shape="rectangle">
+  <rect x="2544.3859999999995" y="1792.75" width="373.17699999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2730.9744999999994" y="1819.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2730.9744999999994" dy="-3.9000000000000012">HistoryStore &amp; SessionStore (v2)</tspan><tspan x="2730.9744999999994" dy="16.900000000000002">96点 JSON 归档 + QSaveFile 原子恢复 (NaN 严格保留)</tspan></text>
+</g>
+<g class="node" data-id="OPT" data-label="StorageOptimizer (DP 求解器)
+96时段 x 81 SOC 状态 · 计及效率与电池折旧" data-shape="rectangle">
+  <rect x="2831.3613749999995" y="2036.6" width="314.638" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2988.6803749999995" y="2063.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2988.6803749999995" dy="-3.9000000000000012">StorageOptimizer (DP 求解器)</tspan><tspan x="2988.6803749999995" dy="16.900000000000002">96时段 x 81 SOC 状态 · 计及效率与电池折旧</tspan></text>
+</g>
+<g class="node" data-id="SET" data-label="SettlementEngine
+日前/实时双结算与偏差考核 · 蒙特卡洛风险评估" data-shape="rectangle">
+  <rect x="2449.4503749999994" y="2036.6" width="353.911" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2626.4058749999995" y="2063.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2626.4058749999995" dy="-3.9000000000000012">SettlementEngine</tspan><tspan x="2626.4058749999995" dy="16.900000000000002">日前/实时双结算与偏差考核 · 蒙特卡洛风险评估</tspan></text>
+</g>
+<g class="node" data-id="FC" data-label="ForecastEngine (IPriceForecastProvider)
+C++ ARX 分位数预测 (P10/P50/P90) + 可选 Python Sidecar" data-shape="rectangle">
+  <rect x="2911.4102083333332" y="505.70000000000005" width="389.4789999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3106.1497083333334" y="532.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="3106.1497083333334" dy="-3.9000000000000012">ForecastEngine (IPriceForecastProvider)</tspan><tspan x="3106.1497083333334" dy="16.900000000000002">C++ ARX 分位数预测 (P10/P50/P90) + 可选 Python Sidecar</tspan></text>
+</g>
+<g class="node" data-id="AG" data-label="VppAgent (ReAct 多轮状态机)
+LLM Function-Calling 与 离线确定性编排 双模自动降级" data-shape="rectangle">
+  <rect x="2811.8749583333333" y="302.1" width="382.80999999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3003.2799583333335" y="329" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="3003.2799583333335" dy="-3.9000000000000012">VppAgent (ReAct 多轮状态机)</tspan><tspan x="3003.2799583333335" dy="16.900000000000002">LLM Function-Calling 与 离线确定性编排 双模自动降级</tspan></text>
+</g>
+<g class="node" data-id="TR" data-label="ToolRegistry (5 大结构化工具)
+查遥测 / 跑预测 / DP寻优 / 算风险 / 提工单" data-shape="rectangle">
+  <rect x="2849.9258583333335" y="403.90000000000003" width="299.818" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2999.8348583333336" y="430.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2999.8348583333336" dy="-3.9000000000000012">ToolRegistry (5 大结构化工具)</tspan><tspan x="2999.8348583333336" dy="16.900000000000002">查遥测 / 跑预测 / DP寻优 / 算风险 / 提工单</tspan></text>
+</g>
+<g class="node" data-id="GD" data-label="SafetyGuardrail (纯C++物理硬护栏)
+闭锁检查 / SOP功率限幅 / SOC 10%-90% / 防倒挂" data-shape="rectangle">
+  <rect x="2506.570775" y="505.70000000000005" width="331.6809999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2672.411275" y="532.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2672.411275" dy="-3.9000000000000012">SafetyGuardrail (纯C++物理硬护栏)</tspan><tspan x="2672.411275" dy="16.900000000000002">闭锁检查 / SOP功率限幅 / SOC 10%-90% / 防倒挂</tspan></text>
+</g>
+<g class="node" data-id="MM" data-label="ModbusMaster
+500ms 周期轮询 + 高优遥控/遥调插队 + 超时重传状态机" data-shape="rectangle">
+  <rect x="1398.0988749999997" y="738.1000000000001" width="391.702" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1593.9498749999998" y="765.0000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1593.9498749999998" dy="-3.9000000000000012">ModbusMaster</tspan><tspan x="1593.9498749999998" dy="16.900000000000002">500ms 周期轮询 + 高优遥控/遥调插队 + 超时重传状态机</tspan></text>
+</g>
+<g class="node" data-id="CH" data-label="ITransportChannel (多态通信插座)" data-shape="rectangle">
+  <rect x="1709.1111249999997" y="839.9000000000001" width="253.13499999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1835.6786249999996" y="858.3500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ITransportChannel (多态通信插座)</text>
+</g>
+<g class="node" data-id="ST" data-label="SerialTransport
+真 QSerialPort (USB-RS485 / com0com)" data-shape="rectangle">
+  <rect x="1848.7523749999996" y="924.8000000000002" width="271.65999999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1984.5823749999995" y="951.7000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1984.5823749999995" dy="-3.9000000000000012">SerialTransport</tspan><tspan x="1984.5823749999995" dy="16.900000000000002">真 QSerialPort (USB-RS485 / com0com)</tspan></text>
+</g>
+<g class="node" data-id="LT" data-label="LoopbackTransport
+内存通道 + 断帧/丢包/CRC 故障注入" data-shape="rectangle">
+  <rect x="1552.7973749999996" y="924.8000000000002" width="267.9549999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1686.7748749999996" y="951.7000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1686.7748749999996" dy="-3.9000000000000012">LoopbackTransport</tspan><tspan x="1686.7748749999996" dy="16.900000000000002">内存通道 + 断帧/丢包/CRC 故障注入</tspan></text>
+</g>
+<g class="node" data-id="SL" data-label="VirtualEmsSlave (虚拟 BMS+PCS)
+四遥点表 + 100ms 物理积分 + 安全互锁异常(0x04)" data-shape="rectangle">
+  <rect x="1513.5243749999997" y="1026.6000000000001" width="346.501" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1686.7748749999996" y="1053.5000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1686.7748749999996" dy="-3.9000000000000012">VirtualEmsSlave (虚拟 BMS+PCS)</tspan><tspan x="1686.7748749999996" dy="16.900000000000002">四遥点表 + 100ms 物理积分 + 安全互锁异常(0x04)</tspan></text>
+</g>
+<g class="node" data-id="MC" data-label="ModbusCodec
+0x03/0x04/0x06/0x10 &amp; 0x8x 异常编解码" data-shape="rectangle">
+  <rect x="96" y="1792.75" width="284.99799999999993" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="238.49899999999997" y="1819.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="238.49899999999997" dy="-3.9000000000000012">ModbusCodec</tspan><tspan x="238.49899999999997" dy="16.900000000000002">0x03/0x04/0x06/0x10 &amp; 0x8x 异常编解码</tspan></text>
+</g>
+<g class="node" data-id="RB" data-label="RingBuffer + modbus_crc.h
+4096B 环形滑窗 + constexpr CRC-16" data-shape="rectangle">
+  <rect x="109.70850000000002" y="1892.7999999999997" width="257.5809999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="238.49899999999997" y="1919.6999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="238.49899999999997" dy="-3.9000000000000012">RingBuffer + modbus_crc.h</tspan><tspan x="238.49899999999997" dy="16.900000000000002">4096B 环形滑窗 + constexpr CRC-16</tspan></text>
+</g>
+<g class="node" data-id="HW" data-label="真实储能柜 / STM32 开发板
+(RS-485 串口)" data-shape="rectangle">
+  <rect x="2821.0351666666666" y="1524.9" width="214.60299999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2928.3366666666666" y="1551.8000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2928.3366666666666" dy="-3.9000000000000012">真实储能柜 / STM32 开发板</tspan><tspan x="2928.3366666666666" dy="16.900000000000002">(RS-485 串口)</tspan></text>
+</g>
+<g class="node" data-id="AI_EXT" data-label="外部 LLM / FastAPI 预测服务
+(可选，断网自动降级)" data-shape="rectangle">
+  <rect x="3063.6381666666666" y="1524.9" width="219.78999999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="3173.5331666666666" y="1551.8000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="3173.5331666666666" dy="-3.9000000000000012">外部 LLM / FastAPI 预测服务</tspan><tspan x="3173.5331666666666" dy="16.900000000000002">(可选，断网自动降级)</tspan></text>
+</g>
+<g class="node" data-id="QTST" data-label="tst_protocol / tst_market / tst_guardrail
+断帧CRC / DP约束 / 双结算精度 / 护栏越界拦截" data-shape="rectangle">
+  <rect x="100.79112499999974" y="84" width="333.16299999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="267.37262499999974" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="267.37262499999974" dy="-3.9000000000000012">tst_protocol / tst_market / tst_guardrail</tspan><tspan x="267.37262499999974" dy="16.900000000000002">断帧CRC / DP约束 / 双结算精度 / 护栏越界拦截</tspan></text>
+</g>
+</svg>

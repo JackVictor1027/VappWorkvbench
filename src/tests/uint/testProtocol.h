@@ -14,6 +14,8 @@ private slots:
         const QByteArray req = ModbusCodec::buildReadHolding(0x01,0x0000,0x0003);
         qDebug()<<"[编码测试] 读请求帧 = "<<req.toHex(' ').toUpper()<<'\n';
 
+        QCOMPARE(req.toHex(' ').toUpper(),QByteArray("01 03 00 00 00 03 05 CB"));
+
         const QByteArray WriteReq = ModbusCodec::buildWriteSingle(0x01,0x012C,1000);
         qDebug()<<"[编码测试] 写请求帧 = "<<WriteReq.toHex(' ').toUpper()<<'\n';
     }
@@ -43,13 +45,17 @@ private slots:
 
         rx.push(chunk3,sizeof(chunk3));
         auto res3 = ModbusCodec::tryParseResponse(rx,0x01);
+        QVERIFY(std::holds_alternative<ReadHoldingResp>(res3));
         if(std::holds_alternative<ReadHoldingResp>(res3)){
             // 是ParseError联合体类型
             const auto& resp = std::get<ReadHoldingResp>(res3);
+            // 补上真实断言
+            QCOMPARE(resp.registers[0],static_cast<uint16_t>(7524));
             qDebug()<<"[第3段到达]解析成功！电压="<<resp.registers[0] * 0.1
                      <<"V,电流="<<ModbusCodec::toInt16(resp.registers[1])*0.1
                      <<"A,Soc="<<resp.registers[2]*0.1<<'%';
-        }
+
+            }
     }
 };
 

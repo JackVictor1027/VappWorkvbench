@@ -16,6 +16,7 @@ include($$PWD/src/ui/ui.pri)
 include($$PWD/src/services/services.pri)
 include($$PWD/src/io/io.pri)
 include($$PWD/src/protocol/protocol.pri)
+include($$PWD/src/device/device.pri)
 
 SOURCES += \
     $$PWD/main.cpp \
@@ -33,6 +34,3 @@ DEFINES += HISTORY_RECORD_DIR=\\\"$$PWD/history\\\"
 qnx: target.path = /tmp/$${TARGET}/bin
 else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
-
-SUBDIRS += \
-    src/tests/uint/test_uint.pro

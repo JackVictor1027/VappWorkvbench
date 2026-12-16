@@ -3,6 +3,8 @@
 
 #include <cstdint>
 #include<QVector>
+#include<variant>
+#include<QByteArray>
 #include "ring_buffer.h"
 #include "modbus_crc.h"
 namespace vpp{

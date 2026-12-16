@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198.145 327.6" width="1198.145" height="327.6" style="--bg:#FFFFFF;--fg:#1E293B;--line:#64748B;--muted:#475569;--surface:#F8FAFC;--border:#CBD5E1;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="Up" data-label="闭环 A · 硬件遥测实时采集（每 500ms 自动循环 · QThread）">
+  <rect x="40" y="40" width="1041.081" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="40" width="1041.081" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">闭环 A · 硬件遥测实时采集（每 500ms 自动循环 · QThread）</text>
+</g>
+<g class="subgraph" data-id="Down" data-label="闭环 B · AI 预测与安全遥调控制（人工审批后才动硬件）">
+  <rect x="40" y="173.8" width="1118.145" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="173.8" width="1118.145" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="187.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">闭环 B · AI 预测与安全遥调控制（人工审批后才动硬件）</text>
+</g>
+<polyline class="edge" data-from="U1" data-to="U2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="269.121,110.9 317.121,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U2" data-to="U3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="532.4649999999999,110.9 580.4649999999999,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U3" data-to="U4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="795.8089999999999,110.9 843.8089999999999,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D1" data-to="D2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="299.50199999999995,244.70000000000002 347.50199999999995,244.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D2" data-to="D3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="596.9319999999999,244.70000000000002 644.9319999999999,244.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D3" data-to="D4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="870.6499999999999,244.70000000000002 918.6499999999999,244.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="U1" data-label="1. 储能柜 / VirtualEmsSlave
+发出 16 进制 Modbus 字节流" data-shape="rectangle">
+  <rect x="56" y="84" width="213.12099999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="162.5605" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="162.5605" dy="-3.9000000000000012">1. 储能柜 / VirtualEmsSlave</tspan><tspan x="162.5605" dy="16.900000000000002">发出 16 进制 Modbus 字节流</tspan></text>
+</g>
+<g class="node" data-id="U2" data-label="2. RingBuffer + ModbusCodec
+滑窗防粘包 + CRC-16 验真" data-shape="rectangle">
+  <rect x="317.121" y="84" width="215.344" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="424.793" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="424.793" dy="-3.9000000000000012">2. RingBuffer + ModbusCodec</tspan><tspan x="424.793" dy="16.900000000000002">滑窗防粘包 + CRC-16 验真</tspan></text>
+</g>
+<g class="node" data-id="U3" data-label="3. ModbusMaster
+解析出 电压/电流/SOC/告警" data-shape="rectangle">
+  <rect x="580.4649999999999" y="84" width="215.34399999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="688.137" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="688.137" dy="-3.9000000000000012">3. ModbusMaster</tspan><tspan x="688.137" dy="16.900000000000002">解析出 电压/电流/SOC/告警</tspan></text>
+</g>
+<g class="node" data-id="U4" data-label="4. QueuedConnection 跨线程
+安全投递给 UI 能流图与仪表" data-shape="rectangle">
+  <rect x="843.8089999999999" y="84" width="221.272" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="954.4449999999998" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="954.4449999999998" dy="-3.9000000000000012">4. QueuedConnection 跨线程</tspan><tspan x="954.4449999999998" dy="16.900000000000002">安全投递给 UI 能流图与仪表</tspan></text>
+</g>
+<g class="node" data-id="D1" data-label="1. ForecastEngine
+预测未来 96 点 P10/P50/P90 电价" data-shape="rectangle">
+  <rect x="56" y="217.8" width="243.50199999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="177.75099999999998" y="244.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="177.75099999999998" dy="-3.9000000000000012">1. ForecastEngine</tspan><tspan x="177.75099999999998" dy="16.900000000000002">预测未来 96 点 P10/P50/P90 电价</tspan></text>
+</g>
+<g class="node" data-id="D2" data-label="2. VppAgent + DP 求解器
+算出最赚钱充放曲线与偏差风险" data-shape="rectangle">
+  <rect x="347.50199999999995" y="217.8" width="249.42999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="472.2169999999999" y="244.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="472.2169999999999" dy="-3.9000000000000012">2. VppAgent + DP 求解器</tspan><tspan x="472.2169999999999" dy="16.900000000000002">算出最赚钱充放曲线与偏差风险</tspan></text>
+</g>
+<g class="node" data-id="D3" data-label="3. SafetyGuardrail 硬护栏
+校验 SOC 10%-90% 与功率红线" data-shape="rectangle">
+  <rect x="644.9319999999999" y="217.8" width="225.718" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="757.7909999999999" y="244.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="757.7909999999999" dy="-3.9000000000000012">3. SafetyGuardrail 硬护栏</tspan><tspan x="757.7909999999999" dy="16.900000000000002">校验 SOC 10%-90% 与功率红线</tspan></text>
+</g>
+<g class="node" data-id="D4" data-label="4. UI 人工点确认 (HITL)
+通过主站 0x06/0x10 写下位机" data-shape="rectangle">
+  <rect x="918.6499999999999" y="217.8" width="223.495" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1030.3974999999998" y="244.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1030.3974999999998" dy="-3.9000000000000012">4. UI 人工点确认 (HITL)</tspan><tspan x="1030.3974999999998" dy="16.900000000000002">通过主站 0x06/0x10 写下位机</tspan></text>
+</g>
+</svg>

@@ -2,6 +2,7 @@
 #define RING_BUFFER_H
 #include<array>
 #include<cstddef>
+#include<algorithm>
 namespace vpp{
 
 template <typename T, std::size_t Capacity>

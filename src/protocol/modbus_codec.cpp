@@ -12,7 +12,7 @@ void appendCrc16Tail(QByteArray& frame){
     const uint16_t crc = vpp::calcModbusCrc16(reinterpret_cast<const uint8_t*>(frame.constData()),
                                               static_cast<std::size_t>(frame.size()));
     frame.append(static_cast<char>(crc & 0xFF));
-    frame.append(static_cast<char>(crc>>8 & 0xFF));
+    frame.append(static_cast<char>((crc>>8) & 0xFF));
 }
 
 // 辅助函数：从大端字节数组指定偏移读出 1 个 uint16_t
